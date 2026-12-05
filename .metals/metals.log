@@ -1,0 +1,2 @@
+2026.12.05 18:04:36 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.05 18:12:07 INFO  no build target found for C:\Users\hj152\OneDrive\??\GitHub\MIS571-F26\Src\VendorAuditApplicationGroup1\app\src\main\java\com\example\vendorauditgroup1\QueryCatalog.java. Using fallback presentation compiler.
