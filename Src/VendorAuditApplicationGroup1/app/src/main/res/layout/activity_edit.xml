@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/background">
+<TextView android:id="@+id/edit_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/primary" android:padding="18dp" android:textColor="#FFFFFF" android:textSize="20sp" android:text="Edit Record"/>
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"><LinearLayout android:id="@+id/fields" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:orientation="vertical"/></ScrollView>
+<Button android:id="@+id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save Record"/>
+</LinearLayout>

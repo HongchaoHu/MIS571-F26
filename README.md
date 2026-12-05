@@ -1,26 +1,44 @@
-# MIS 571 Group 1 — Vendor Audit Tracking
+# MIS 571 Group 1 - Vendor Audit Tracking
 
-Starter repository for the MIS 571 Group 1 Vendor Audit and Qualification Tracking System. The project is primarily an Android Studio app using SQLite on the device.
+Android application and SQLite database for the MIS 571 Vendor Audit and Qualification Tracking System.
 
-## Repository layout
+## Final application
 
-- `android/` — Android Studio project (Kotlin) with a starter SQLite database.
-- `Src/MIS 571_Group 1_Milestone_1.docx` — business problem and expected tables.
-- `Src/Project Milestone 2.docx` — conceptual database design and milestone deliverable.
-- `Src/Mockup Data(Mockup Data).csv` — sample vendor audit data for local development and database testing.
-- The `.url` files in the repository root are SharePoint shortcuts to the original course files; access may require a WPI account.
+Open `Src/VendorAuditApplicationGroup1/` in Android Studio. This Java application contains the completed dashboard, vendor search, maintenance forms, and audit reports.
 
-The app is intended to track vendors, audits, employee responsibilities, IT/QA/cybersecurity reviews, findings, and final qualification. Use the milestone documents as the source of truth for refining the SQLite schema; the starter database is intentionally only a placeholder.
+The Kotlin project in `android/` is an unused starter project. It contains only a placeholder `records` table and is not the final application.
 
-## Android app
+## Bundled database
 
-Open the `android/` folder in Android Studio, allow Gradle sync to finish, then run the `app` configuration on an emulator or device. The starter screen opens the SQLite database in `android/app/src/main/java/edu/wpi/mis571/data/AppDatabase.kt`.
+The app uses `Src/VendorAuditApplicationGroup1/app/src/main/assets/vendor_audit.db`.
 
-The `records` table is only a placeholder. Replace it with the schema and migrations required by the project milestones before adding project features. Do not store credentials or personal data in the repository.
+On first launch, Android copies the bundled database into the application's private database directory. Reinstalling or clearing app data restores the original data. The database contains:
 
-## Project workflow
+- 100 vendors
+- 100 audits
+- 100 QA audits
+- 100 IT audits
+- 100 cybersecurity assessments
+- Business-owner, QA-auditor, and IT-owner reference tables
 
-1. Review the milestone documents and mockup data in `Src/`; use the SharePoint shortcuts if you need the originals.
-2. Record the approved requirements, data model, and division of work in the appropriate course deliverable before replacing starter placeholders.
-3. Keep Android app code and SQLite schema/migrations in `android/`.
-4. Do not commit generated build output, local databases, secrets, or private datasets.
+A086 intentionally demonstrates a record-quality anomaly: its completion date is earlier than its start date.
+
+## Run instructions
+
+1. Install Android Studio and Android SDK Platform 35.
+2. Open `Src/VendorAuditApplicationGroup1/`.
+3. Set `sdk.dir` in `local.properties` for the current Windows or macOS environment.
+4. Sync Gradle and create or select an Android emulator.
+5. Run the `app` configuration.
+
+Do not commit `local.properties`, private databases, generated build output, `.gradle/`, or `.idea/`. The bundled mock database is required for the app.
+
+## Repository contents
+
+- `Src/FinalProject.sql` - SQLite create-table script.
+- `Src/audit_queries_script.sql` - executable final query set.
+- `Src/VendorAuditApplicationGroup1/` - final Android application.
+- `Src/MIS 571 Project Report Group 1.docx` - final project report.
+- `Src/semester_project_presentation.pptx` - final presentation.
+- `Src/milestone_3.docx` - Milestone 3 deliverable.
+- `*.url` files - SharePoint shortcuts to original course materials.

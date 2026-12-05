@@ -7,6 +7,7 @@ local.properties
 
 # Local databases and environment files
 *.db
+!Src/VendorAuditApplicationGroup1/app/src/main/assets/vendor_audit.db
 *.sqlite
 *.sqlite3
 .env
