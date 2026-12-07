@@ -35,10 +35,11 @@ Do not commit `local.properties`, private databases, generated build output, `.g
 
 ## Repository contents
 
-- `Src/FinalProject.sql` - SQLite create-table script.
-- `Src/audit_queries_script.sql` - executable final query set.
+- `Src/FinalProject.sql` - schema and indexes; run against an empty SQLite database.
+- `Src/audit_queries_script.sql` - 16 standalone SQLite query examples. These are not all available as app reports.
 - `Src/VendorAuditApplicationGroup1/` - final Android application.
 - `Src/MIS 571 Project Report Group 1.docx` - final project report.
 - `Src/semester_project_presentation.pptx` - final presentation.
+- `Src/Final Project Code Listing.zip` - application source, schema, query script, and bundled sample database.
 - `Src/milestone_3.docx` - Milestone 3 deliverable.
 - `*.url` files - SharePoint shortcuts to original course materials.
