@@ -42,5 +42,3 @@ NOTES:
 - The app displays up to 200 results per query.
 - After editing, return to the relevant screen or rerun search/report to refresh displayed results.
 - If you edit the bundled .db AFTER installing, uninstall/clear app data to load the new bundled file.
-- The final Android build passed successfully on December 5, 2026.
-- Set sdk.dir in local.properties for the current development computer; do not commit this machine-specific file.
